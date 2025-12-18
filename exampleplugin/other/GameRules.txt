@@ -1,0 +1,2 @@
+/gamerule doImmediateRespawn true
+/gamerule keepInventory true
